@@ -260,6 +260,16 @@
       "type": "tts"
     },
     {
+      "name": "STV TTS",
+      "author": "HuongMT",
+      "version": 1,
+      "source": "http://14.225.254.182",
+      "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/stv.tts/stv.tts.zip",
+      "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/stv.tts/icon.png",
+      "description": "Nghe truyện bằng giọng đọc của SangTacViet: Google 4 giọng, TikTok 3 giọng — không cần API key",
+      "type": "tts"
+    },
+    {
       "name": "sudugu",
       "author": "HuongMT",
       "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/sudugu/sudugu.zip",

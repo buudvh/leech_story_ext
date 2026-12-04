@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "name": "STV TTS",
+    "author": "HuongMT",
+    "version": 1,
+    "source": "http://14.225.254.182",
+    "description": "Nghe truyện bằng giọng đọc của SangTacViet: Google 4 giọng, TikTok 3 giọng — không cần API key",
+    "type": "tts"
+  },
+  "script": {
+    "voice": "voice.js",
+    "tts": "tts.js"
+  },
+  "config": {
+    "preload_size": 3,
+    "max_length": 200,
+    "required_api_key": false,
+    "support_url": "",
+    "BASE_URL": {
+      "title": "Địa chỉ SangTacViet (mặc định: http://14.225.254.182)",
+      "mode": "input",
+      "format": "text",
+      "default": "http://14.225.254.182"
+    }
+  }
+}
