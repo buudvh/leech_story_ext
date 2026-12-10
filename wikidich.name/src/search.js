@@ -2,7 +2,8 @@ load('config.js');
 
 // Tìm truyện theo tên (/tim-kiem, mọi thể loại) — cùng trang tìm của tiện ích wikidich, cần đăng nhập Wiki Dịch.
 function execute(key, page) {
-    if (!page) page = '0';
+    // App gửi "1" cho trang đầu; start của Wiki Dịch là vị trí (offset) ⇒ trang đầu = 0.
+    if (!page || page === '1') page = '0';
     var url = BASE_URL + '/tim-kiem?qs=1&vo=1';
     var response = fetch(url, { method: 'GET', queries: { q: String(key || '').trim(), start: page } });
     if (!response.ok) {
