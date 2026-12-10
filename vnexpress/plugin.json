@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "name": "VnExpress",
+    "author": "HuongMT",
+    "version": 1,
+    "source": "https://vnexpress.net",
+    "regexp": "^(https?://)?(www\\.)?vnexpress\\.net/[a-z0-9-]+-\\d+(-[a-z0-9-]+)?\\.html([?#].*)?$",
+    "description": "Đọc tin tức VnExpress theo chuyên mục: bài viết, ảnh, video, ý kiến bạn đọc",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "news"
+  },
+  "script": {
+    "home": "home.js",
+    "search": "search.js",
+    "article": "article.js"
+  }
+}

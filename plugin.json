@@ -325,6 +325,16 @@
       "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/wikidich.name/icon.png",
       "description": "Lấy bộ name chung của truyện trên Wiki Dịch để nhập vào Name riêng ở Tàng Công Các",
       "type": "name"
+    },
+    {
+      "name": "VnExpress",
+      "author": "HuongMT",
+      "version": 1,
+      "source": "https://vnexpress.net",
+      "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/vnexpress/vnexpress.zip",
+      "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/vnexpress/icon.png",
+      "description": "Đọc tin tức VnExpress theo chuyên mục: bài viết, ảnh, video, ý kiến bạn đọc",
+      "type": "news"
     }
   ]
 }
