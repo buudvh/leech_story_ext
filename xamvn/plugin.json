@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "name": "XamVN",
+    "author": "HuongMT",
+    "version": 1,
+    "source": "https://xamvn.help",
+    "regexp": "^(https?://)?(www\\.)?xamvn\\.[a-z]+/threads/([^/?#]*\\.)?\\d+",
+    "description": "Đọc diễn đàn XamVN (nội dung nhạy cảm): các box, bài mới, chủ đề nhiều trang có ảnh / video / trích dẫn",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "forum",
+    "tag": "nsfw",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "posts": "posts.js"
+  }
+}

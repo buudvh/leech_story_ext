@@ -335,6 +335,18 @@
       "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/vnexpress/icon.png",
       "description": "Đọc tin tức VnExpress theo chuyên mục: bài viết, ảnh, video, ý kiến bạn đọc",
       "type": "news"
+    },
+    {
+      "name": "XamVN",
+      "author": "HuongMT",
+      "version": 1,
+      "source": "https://xamvn.help",
+      "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/xamvn/xamvn.zip",
+      "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/xamvn/icon.png",
+      "description": "Đọc diễn đàn XamVN (nội dung nhạy cảm): các box, bài mới, chủ đề nhiều trang có ảnh / video / trích dẫn",
+      "type": "forum",
+      "tag": "nsfw",
+      "nsfw": true
     }
   ]
 }
