@@ -305,6 +305,26 @@
       "source": "https://www.qimao.com",
       "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/qimao/icon.png",
       "description": "Đọc truyện trên 七猫小说 (qimao.com, miễn phí): bảng xếp hạng theo kênh, phân loại tác phẩm, bộ lọc kênh/số chữ/cập nhật/tình trạng/sắp xếp"
+    },
+    {
+      "name": "STV Name",
+      "author": "HuongMT",
+      "version": 1,
+      "source": "http://14.225.254.182",
+      "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/stv.name/stv.name.zip",
+      "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/stv.name/icon.png",
+      "description": "Lấy bộ name của truyện trên SangTacViet (mọi nguồn, mỗi gói namesys một bộ) để nhập vào Name riêng ở Tàng Công Các",
+      "type": "name"
+    },
+    {
+      "name": "Wiki dịch Name",
+      "author": "HuongMT",
+      "version": 1,
+      "source": "https://wikicv.org",
+      "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/wikidich.name/wikidich.name.zip",
+      "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/wikidich.name/icon.png",
+      "description": "Lấy bộ name chung của truyện trên Wiki Dịch để nhập vào Name riêng ở Tàng Công Các",
+      "type": "name"
     }
   ]
 }

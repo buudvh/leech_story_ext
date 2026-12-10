@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "name": "STV Name",
+    "author": "HuongMT",
+    "version": 1,
+    "source": "http://14.225.254.182",
+    "regexp": "(https?://)?(www\\.)?(sangtacviet\\.[a-z]+|14\\.225\\.254\\.182)/truyen/[^/]+/\\d+/[^/?#]+/?([?#].*)?",
+    "description": "Lấy bộ name của truyện trên SangTacViet (mọi nguồn của truyện, mỗi gói namesys một bộ) để nhập vào Name riêng ở Tàng Công Các",
+    "locale": "vi_VN",
+    "type": "name",
+    "language": "javascript"
+  },
+  "script": {
+    "search": "search.js",
+    "name": "name.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Địa chỉ SangTacViet (để trống = theo link truyện)",
+      "mode": "input",
+      "format": "text",
+      "default": "http://14.225.254.182"
+    }
+  }
+}

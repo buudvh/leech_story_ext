@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "name": "Wiki dịch Name",
+    "author": "HuongMT",
+    "version": 1,
+    "source": "https://wikicv.org",
+    "regexp": "(https?://)?(www\\.)?[^/]*wiki[^/]*/truyen/[^/?#]+/?([?#].*)?",
+    "description": "Lấy bộ name chung (COMMON) của truyện trên Wiki Dịch để nhập vào Name riêng ở Tàng Công Các. Tìm kiếm cần đăng nhập Wiki Dịch (Mở link lỗi để đăng nhập)",
+    "locale": "vi_VN",
+    "type": "name",
+    "language": "javascript"
+  },
+  "script": {
+    "search": "search.js",
+    "name": "name.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Địa chỉ Wiki Dịch",
+      "mode": "input",
+      "format": "text",
+      "default": "https://wikicv.org"
+    }
+  }
+}
