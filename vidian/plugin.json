@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "name": "Tiên Hiền Thư Viện",
+    "author": "HuongMT",
+    "version": 1,
+    "source": "https://vidian.vn",
+    "regexp": "^(https?://)?(www\\.)?vidian\\.vn/(chi-tiet|qa)/[^/?#]+/?([?#].*)?$",
+    "description": "Tiên Hiền Thư Viện (vidian.vn): review, tóm tắt, nhân vật, trích dẫn truyện theo danh mục / thể loại, hỏi đáp, bình luận",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "news"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "article": "article.js"
+  }
+}

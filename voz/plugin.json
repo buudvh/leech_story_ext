@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "name": "VOZ",
+    "author": "HuongMT",
+    "version": 1,
+    "source": "https://voz.vn",
+    "regexp": "^(https?://)?(www\\.)?voz\\.vn/t/[^/?#]*\\.\\d+(/.*)?$",
+    "description": "Diễn đàn VOZ: duyệt box, bài mới, đọc chủ đề (trích dẫn, spoiler, ảnh, video, cảm xúc, chữ ký), tìm chủ đề",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "forum"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "posts": "posts.js"
+  }
+}
