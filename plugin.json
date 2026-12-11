@@ -351,7 +351,7 @@
     {
       "name": "VOZ",
       "author": "HuongMT",
-      "version": 1,
+      "version": 2,
       "source": "https://voz.vn",
       "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/voz/voz.zip",
       "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/voz/icon.png",
@@ -361,7 +361,7 @@
     {
       "name": "Diễn đàn GVN",
       "author": "HuongMT",
-      "version": 1,
+      "version": 2,
       "source": "https://f.gvn.co",
       "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/gvn/gvn.zip",
       "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/gvn/icon.png",
@@ -377,6 +377,16 @@
       "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/vidian/icon.png",
       "description": "Tiên Hiền Thư Viện (vidian.vn): review, tóm tắt, nhân vật, trích dẫn truyện theo danh mục / thể loại, hỏi đáp, bình luận",
       "type": "news"
+    },
+    {
+      "name": "Kênh Sinh Viên",
+      "author": "HuongMT",
+      "version": 1,
+      "source": "https://kenhsinhvien.vn",
+      "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/kenhsinhvien/kenhsinhvien.zip",
+      "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/kenhsinhvien/icon.png",
+      "description": "Diễn đàn Kênh Sinh Viên: truyện dài, truyện ngắn, thơ văn, phim ảnh, âm nhạc, game, tâm sự sinh viên; đọc chủ đề có trích dẫn, spoiler, ảnh, video",
+      "type": "forum"
     }
   ]
 }

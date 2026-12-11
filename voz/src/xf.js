@@ -1,6 +1,6 @@
-// Thư viện chung cho diễn đàn XenForo 2 (voz.vn, f.gvn.co) — loại "forum" của Tàng Công Các (hợp đồng vbook "News & Forum").
-// Cần `config.js` khai trước: BASE_URL, SITE_NAME, IMAGE_HEADERS. Hai tiện ích dùng **cùng một bản** file này — sửa thì chép
-// sang cả hai thư mục.
+// Thư viện chung cho diễn đàn XenForo 2 (voz.vn, f.gvn.co, kenhsinhvien.vn) — loại "forum" của Tàng Công Các (hợp đồng vbook "News & Forum").
+// Cần `config.js` khai trước: BASE_URL, SITE_NAME, IMAGE_HEADERS. Các tiện ích này dùng **cùng một bản** file — sửa thì chép
+// sang mọi thư mục (voz, gvn, kenhsinhvien).
 
 // ---------------------------------------------------------------- URL
 
@@ -39,14 +39,20 @@ function lastOf(scope, selector) {
 // ---------------------------------------------------------------- Tải trang
 
 // Tải một trang HTML của diễn đàn. Trả { doc } hoặc { error } (Response.error dựng sẵn). Trang đăng nhập (diễn đàn bắt đăng
-// nhập để xem / tìm) ⇒ lỗi kèm hướng dẫn "Mở link lỗi" (trình duyệt của app chép cookie đăng nhập về).
+// nhập để xem / tìm — có nơi trả kèm mã 403, vd tìm kiếm của Kênh Sinh Viên) ⇒ lỗi kèm hướng dẫn "Mở link lỗi" (trình
+// duyệt của app chép cookie đăng nhập về).
 function loadPage(url) {
     var response = fetch(url, { headers: { 'Referer': BASE_URL + '/' } });
-    if (!response.ok) return { error: Response.error('HTTP ' + response.status + ' ' + url) };
-    var doc = response.html();
-    if (isLoginPage(doc)) {
+    var doc = null;
+    try {
+        doc = response.html();
+    } catch (e) {
+        doc = null;
+    }
+    if (doc && isLoginPage(doc)) {
         return { error: Response.error(SITE_NAME + ' yêu cầu đăng nhập để xem trang này. Bấm "Mở link lỗi", đăng nhập rồi đóng trình duyệt để thử lại: ' + url) };
     }
+    if (!response.ok || !doc) return { error: Response.error('HTTP ' + response.status + ' ' + url) };
     return { doc: doc };
 }
 
