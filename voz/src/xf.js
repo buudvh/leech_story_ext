@@ -152,7 +152,6 @@ function nodeItem(node) {
         posts: stats.size() > 1 ? cleanText(stats.get(1).text()) : '',
         host: BASE_URL
     };
-    if (!item.threads && !item.posts) item.threads = '–';
     item.action = /node--category/.test(cls)
         ? { type: 'explore', name: name, script: 'explore.js', input: link }
         : { type: 'list', name: name, script: 'list.js', input: link };
@@ -171,7 +170,6 @@ function subNodeItems(node, parentName) {
             name: '↳ ' + name,
             link: link,
             description: 'Box con của ' + parentName,
-            threads: '–',
             host: BASE_URL,
             action: isCategory
                 ? { type: 'explore', name: name, script: 'explore.js', input: link }

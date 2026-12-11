@@ -2,7 +2,7 @@
   "metadata": {
     "name": "VOZ",
     "author": "HuongMT",
-    "version": 2,
+    "version": 3,
     "source": "https://voz.vn",
     "regexp": "^(https?://)?(www\\.)?voz\\.vn/t/[^/?#]*\\.\\d+(/.*)?$",
     "description": "Diễn đàn VOZ: duyệt box, bài mới, đọc chủ đề (trích dẫn, spoiler, ảnh, video, cảm xúc, chữ ký), tìm chủ đề",

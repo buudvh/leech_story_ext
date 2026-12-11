@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "name": "虎扑社区",
+    "author": "HuongMT",
+    "version": 1,
+    "source": "https://bbs.hupu.com",
+    "regexp": "^(https?://)?(bbs\\.hupu\\.com/\\d{6,}(-\\d+)?\\.html|m\\.hupu\\.com/bbs/\\d{6,}\\.html)([?#].*)?$",
+    "description": "Diễn đàn 虎扑 (Hupu): 步行街 (phố đi bộ — tâm sự, hóng chuyện), giải trí, game, thể thao; bài hot, mọi box, đọc chủ đề có trả lời nổi bật, trích dẫn, ảnh, video; tìm kiếm",
+    "locale": "zh_CN",
+    "language": "javascript",
+    "type": "forum"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "explore": "explore.js",
+    "search": "search.js",
+    "posts": "posts.js"
+  }
+}

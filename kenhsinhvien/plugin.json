@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Kênh Sinh Viên",
     "author": "HuongMT",
-    "version": 1,
+    "version": 2,
     "source": "https://kenhsinhvien.vn",
     "regexp": "^(https?://)?(www\\.)?kenhsinhvien\\.vn/t/[^/?#]*\\.\\d+(/.*)?$",
     "description": "Diễn đàn Kênh Sinh Viên: truyện dài, truyện ngắn, thơ văn, phim ảnh, âm nhạc, game, tâm sự sinh viên; đọc chủ đề có trích dẫn, spoiler, ảnh, video",

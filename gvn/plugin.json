@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Diễn đàn GVN",
     "author": "HuongMT",
-    "version": 2,
+    "version": 3,
     "source": "https://f.gvn.co",
     "regexp": "^(https?://)?f\\.gvn\\.co/threads/[^/?#]*\\.\\d+(/.*)?$",
     "description": "Diễn đàn GameVN (f.gvn.co): duyệt box, bài mới, đọc chủ đề (trích dẫn, spoiler, ảnh, video, cảm xúc, chữ ký), tìm chủ đề",

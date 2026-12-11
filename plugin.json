@@ -351,7 +351,7 @@
     {
       "name": "VOZ",
       "author": "HuongMT",
-      "version": 2,
+      "version": 3,
       "source": "https://voz.vn",
       "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/voz/voz.zip",
       "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/voz/icon.png",
@@ -361,7 +361,7 @@
     {
       "name": "Diễn đàn GVN",
       "author": "HuongMT",
-      "version": 2,
+      "version": 3,
       "source": "https://f.gvn.co",
       "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/gvn/gvn.zip",
       "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/gvn/icon.png",
@@ -381,11 +381,21 @@
     {
       "name": "Kênh Sinh Viên",
       "author": "HuongMT",
-      "version": 1,
+      "version": 2,
       "source": "https://kenhsinhvien.vn",
       "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/kenhsinhvien/kenhsinhvien.zip",
       "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/kenhsinhvien/icon.png",
       "description": "Diễn đàn Kênh Sinh Viên: truyện dài, truyện ngắn, thơ văn, phim ảnh, âm nhạc, game, tâm sự sinh viên; đọc chủ đề có trích dẫn, spoiler, ảnh, video",
+      "type": "forum"
+    },
+    {
+      "name": "虎扑社区",
+      "author": "HuongMT",
+      "version": 1,
+      "source": "https://bbs.hupu.com",
+      "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/hupu/hupu.zip",
+      "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/hupu/icon.png",
+      "description": "Diễn đàn 虎扑 (Hupu): 步行街 (phố đi bộ — tâm sự, hóng chuyện), giải trí, game, thể thao; bài hot, mọi box, đọc chủ đề có trả lời nổi bật, trích dẫn, ảnh, video; tìm kiếm",
       "type": "forum"
     }
   ]
