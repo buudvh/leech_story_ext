@@ -288,6 +288,15 @@
       "description": "Đọc truyện trên SangTacViet, hỗ trợ Home, thể loại và chương tải động bằng WebView"
     },
     {
+      "name": "STV App",
+      "author": "HuongMT",
+      "version": 1,
+      "source": "https://sangtacviet.com",
+      "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/stv.app/stv.app.zip",
+      "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/stv.app/icon.png",
+      "description": "Đọc truyện trên SangTacViet theo API của app: tải chương trực tiếp, lấy nội dung gốc chưa dịch (bản tiếng Trung)"
+    },
+    {
       "name": "YouTube",
       "author": "HuongMT",
       "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/youtube/youtube.zip",
