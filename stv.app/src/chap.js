@@ -86,9 +86,11 @@ function stvMergeCookie(jar, rid) {
 
 // Chạy script grantcontext với vài biến giả lập môi trường app (window/document/app/Capacitor) để lấy
 // app.reader.chapterkey; trả lại các biến toàn cục cũ sau khi chạy.
-// Script kiểm tra `typeof window` rồi mới làm việc: đặt qua globalThis có thể không hiện ra trong eval trên
-// JavaScriptCore, nên chạy bằng new Function với tham số cùng tên (script lẫn eval bên trong đều thấy), đồng thời
-// vẫn đặt tạm biến toàn cục cho trường hợp script đọc globalThis.
+// - Script kiểm tra `window.Engine`/`window.Android`/`window.java`... (nếu có thì thoát sớm không tạo key), nên
+//   `window` phải là object sạch chỉ có document/app/Capacitor — KHÔNG dùng chính globalThis (global của app có
+//   Engine, Html, fetch, Response... làm script tưởng môi trường lạ).
+// - Phần lõi script được sinh và chạy ở phạm vi toàn cục, nên vẫn phải đặt tạm biến toàn cục trùng tên (đã trỏ về
+//   các object sạch ở trên); new Function có tham số cùng tên để chắc chắn phần ngoài cũng thấy.
 function stvExtractChapterKey(script) {
     var g = (typeof globalThis !== "undefined") ? globalThis : this;
     var names = ["window", "self", "document", "app", "Capacitor"];
@@ -116,8 +118,8 @@ function stvExtractChapterKey(script) {
     win.app = app;
     win.Capacitor = cap;
     try {
-        g.window = g;
-        g.self = g;
+        g.window = win;
+        g.self = win;
         g.document = doc;
         g.app = app;
         g.Capacitor = cap;
