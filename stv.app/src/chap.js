@@ -84,8 +84,11 @@ function stvMergeCookie(jar, rid) {
     return out.join("; ");
 }
 
-// Chạy script grantcontext trong context này với vài biến toàn cục giả lập môi trường app (window/document/app/
-// Capacitor) để lấy app.reader.chapterkey; trả lại các biến toàn cục cũ sau khi chạy.
+// Chạy script grantcontext với vài biến giả lập môi trường app (window/document/app/Capacitor) để lấy
+// app.reader.chapterkey; trả lại các biến toàn cục cũ sau khi chạy.
+// Script kiểm tra `typeof window` rồi mới làm việc: đặt qua globalThis có thể không hiện ra trong eval trên
+// JavaScriptCore, nên chạy bằng new Function với tham số cùng tên (script lẫn eval bên trong đều thấy), đồng thời
+// vẫn đặt tạm biến toàn cục cho trường hợp script đọc globalThis.
 function stvExtractChapterKey(script) {
     var g = (typeof globalThis !== "undefined") ? globalThis : this;
     var names = ["window", "self", "document", "app", "Capacitor"];
@@ -99,18 +102,28 @@ function stvExtractChapterKey(script) {
             had[names[i]] = false;
         }
     }
+    var app = { reader: {} };
+    var cap = {
+        isNativePlatform: function () { return true; },
+        getPlatform: function () { return "android"; },
+        Plugins: {}
+    };
+    var doc = { hidden: false };
+    var win = {};
+    win.window = win;
+    win.self = win;
+    win.document = doc;
+    win.app = app;
+    win.Capacitor = cap;
     try {
         g.window = g;
         g.self = g;
-        g.document = { hidden: false };
-        g.app = { reader: {} };
-        g.Capacitor = {
-            isNativePlatform: function () { return true; },
-            getPlatform: function () { return "android"; },
-            Plugins: {}
-        };
-        eval(script);
-        var reader = g.app && g.app.reader;
+        g.document = doc;
+        g.app = app;
+        g.Capacitor = cap;
+        var runner = new Function("window", "self", "document", "app", "Capacitor", script);
+        runner(win, win, doc, app, cap);
+        var reader = app.reader;
         var key = reader ? reader.chapterkey : "";
         return key ? String(key) : "";
     } finally {
@@ -152,7 +165,7 @@ function stvReadChapter(base, host, bookid, cid) {
             continue;
         }
         if (!key) {
-            lastError = "Không lấy được chapterkey";
+            lastError = "Không lấy được chapterkey (script " + script.length + " ký tự)";
             continue;
         }
 
