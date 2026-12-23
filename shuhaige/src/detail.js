@@ -34,7 +34,7 @@ function execute(url) {
             genres: [
                 {
                     title: genreName || "全部分类",
-                    input: genres ? genres.input : DEFAULT_GENRES["全部分类"].input,
+                    input: genres ? genres.input : DEFAULT_GENRES[0].input,
                     script: "gen.js"
                 }
             ],
