@@ -13,7 +13,7 @@ function execute(key, page) {
         if (page && SEARCH_PATH.test(page)) {
             url = page.mayBeFillHost(BASE_URL);
         } else {
-            var found = submitSearch(key) || proxySearch(key);
+            var found = submitSearch(key);
             if (!found) return Response.error("Không gửi được form tìm kiếm của shuhaige.net");
             url = found.url;
             doc = found.doc;
@@ -145,16 +145,4 @@ function submitSearch(key) {
         }
     }
     return null;
-}
-
-// Dự phòng: máy chủ trung gian trả về địa chỉ trang kết quả
-function proxySearch(key) {
-    try {
-        var response = fetch(`https://read-web.onrender.com/api/proxy-shuhai?key=${encodeURIComponent(key)}`, { timeout: 15000 });
-        if (!response.ok) return null;
-        var url = String(response.json().data || "");
-        return SEARCH_PATH.test(url) || BOOK_PATH.test(url) ? { url: url, doc: null } : null;
-    } catch (error) {
-        return null;
-    }
 }
