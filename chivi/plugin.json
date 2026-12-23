@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "name": "Chivi",
+    "author": "HuongMT",
+    "version": 1,
+    "source": "https://www.chivi.app",
+    "regexp": "(https?://)?(www\\.)?chivi\\.app/((wn|rd)/books/[A-Za-z0-9]+|uc/trans/[0-9]+)/?",
+    "description": "chivi.app: truyện Trung dịch máy (chọn được máy dịch) và truyện thành viên dịch sẵn. Cần đăng nhập Chivi để đọc; Chivi mở miễn phí 60 chương đầu, các chương sau và phần vượt hạn mức trừ vcoin của tài khoản",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "novel"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "thread_num": 1,
+    "delay": 1500,
+    "support_url": "https://www.chivi.app/_u/login",
+    "TRANSLATOR": {
+      "title": "Máy dịch",
+      "subtitle": "Máy càng mạnh càng tốn hạn mức / vcoin. Đổi xong thì tải lại chương",
+      "mode": "select",
+      "format": "single",
+      "values": ["NMT Nhanh", "NMT Chuẩn", "NMT Đỉnh", "Mặc Hi 61", "KKR Hiện đại", "GPT Luna", "DeepSeek Flash", "Gemini 3.1 Lite", "Gemini 3.5 Lite"],
+      "default": "NMT Chuẩn"
+    }
+  }
+}

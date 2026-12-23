@@ -417,6 +417,17 @@
       "description": "truyendichai.top: truyện Trung Quốc dịch AI (tiên hiệp, huyền huyễn, linh dị, đô thị, ngôn tình…), tìm theo tên truyện / tác giả",
       "type": "novel",
       "locale": "vi_VN"
+    },
+    {
+      "name": "Chivi",
+      "author": "HuongMT",
+      "version": 1,
+      "source": "https://www.chivi.app",
+      "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/chivi/chivi.zip",
+      "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/chivi/icon.png",
+      "description": "chivi.app: truyện Trung dịch máy (chọn được máy dịch) và truyện thành viên dịch sẵn. Cần đăng nhập Chivi để đọc; Chivi mở miễn phí 60 chương đầu, các chương sau và phần vượt hạn mức trừ vcoin của tài khoản",
+      "type": "novel",
+      "locale": "vi_VN"
     }
   ]
 }
