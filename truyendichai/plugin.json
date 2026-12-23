@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "name": "Truyện Dịch AI",
+    "author": "HuongMT",
+    "version": 1,
+    "source": "https://truyendichai.top",
+    "regexp": "(https?://)?(www\\.)?truyendichai\\.top/(?!(?:danh-muc|tag|tac-gia|tim-kiem|truyen-cap-nhat|truyen-moi|truyen-hay|truyen-dang-xem|truyen-theo-doi|doc-nhieu|trending|a-z|lien-he|login|register|api|static)(?:[/?#]|$))[a-z0-9-]+/?",
+    "description": "truyendichai.top: truyện Trung Quốc dịch AI (tiên hiệp, huyền huyễn, linh dị, đô thị, ngôn tình…), tìm theo tên truyện / tác giả",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "novel"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

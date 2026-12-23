@@ -406,6 +406,17 @@
       "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/hupu/icon.png",
       "description": "Diễn đàn 虎扑 (Hupu): 步行街 (phố đi bộ — tâm sự, hóng chuyện), giải trí, game, thể thao; bài hot, mọi box, đọc chủ đề có trả lời nổi bật, trích dẫn, ảnh, video; tìm kiếm",
       "type": "forum"
+    },
+    {
+      "name": "Truyện Dịch AI",
+      "author": "HuongMT",
+      "version": 1,
+      "source": "https://truyendichai.top",
+      "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/truyendichai/truyendichai.zip",
+      "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/truyendichai/icon.png",
+      "description": "truyendichai.top: truyện Trung Quốc dịch AI (tiên hiệp, huyền huyễn, linh dị, đô thị, ngôn tình…), tìm theo tên truyện / tác giả",
+      "type": "novel",
+      "locale": "vi_VN"
     }
   ]
 }
