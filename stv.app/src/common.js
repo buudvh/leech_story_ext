@@ -1,7 +1,7 @@
 var STV_UA = "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1";
 
 function stvBase() {
-    var base = (typeof BASE_URL !== 'undefined' && BASE_URL) ? String(BASE_URL) : "https://sangtacviet.com";
+    var base = (typeof BASE_URL !== 'undefined' && BASE_URL) ? String(BASE_URL) : "http://14.225.254.182";
     return base.replace(/\/+$/, "");
 }
 

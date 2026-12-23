@@ -53,7 +53,7 @@ function execute(url) {
         updateTime ? "Cập nhật: " + updateTime : ""
     ].filter(function (line) { return line; }).join("\n");
 
-    var description = response.select("#book-sumary").text().trim();
+    var description = response.select("#book-sumary").html().trim();
     if (!description) description = meta("og:description");
     if (!description) description = response.select("meta[name='description']").attr("content").trim();
 

@@ -2,8 +2,8 @@
   "metadata": {
     "name": "STV App",
     "author": "HuongMT",
-    "version": 3,
-    "source": "https://sangtacviet.com",
+    "version": 4,
+    "source": "http://14.225.254.182",
     "regexp": "^https?://(?:14\\.225\\.254\\.182|sangtacviet\\.(?:vip|me|com|app))/.*$",
     "description": "Đọc truyện trên SangTacViet theo API của app: tải chương trực tiếp, lấy nội dung gốc chưa dịch (bản tiếng Trung)",
     "locale": "vi_VN",
@@ -114,7 +114,7 @@
       "title": "URL trang chủ",
       "mode": "input",
       "format": "text",
-      "default": "https://sangtacviet.com"
+      "default": "http://14.225.254.182"
     },
     "DEFAULT_COVER": {
       "title": "Default cover url",

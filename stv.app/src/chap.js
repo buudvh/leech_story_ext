@@ -227,19 +227,30 @@ function stvDecodeEntities(text) {
         .replace(/&amp;/gi, "&");
 }
 
+// Đoạn thông báo do STV chèn vào chương (không phải nội dung truyện) cần bỏ:
+// - bản lưu hệ thống / đang xem văn bản gốc / nguồn không hỗ trợ văn bản gốc
+// - dòng cuối chương được mở khoá: "Người mua: TÊN, NGÀY" (hoặc "được mở khoá bởi ...")
+function stvIsNoticeText(text) {
+    var s = String(text || "");
+    return /@Bạn đang đọc bản lưu trong hệ thống/i.test(s)
+        || /Bạn đang xem văn bản gốc chưa dịch/i.test(s)
+        || /không hỗ trợ xem văn bản gốc/i.test(s)
+        || /Người mua\s*:/i.test(s)
+        || /(?:chương|được|đã)[^<]{0,30}mở\s*kho[áa]/i.test(s);
+}
+
 // HTML chương của app -> chữ thuần:
-// - bỏ các đoạn thông báo của STV (bản lưu hệ thống / đang xem văn bản gốc / nguồn không hỗ trợ văn bản gốc)
+// - bỏ các đoạn thông báo của STV (xem stvIsNoticeText)
 // - <i t='中文' ...>bản dịch</i> -> chữ gốc trong thuộc tính t (nguồn không trả thẳng văn bản gốc)
 // - <br>, thẻ khối -> xuống dòng; bỏ thẻ; giải thực thể; chuẩn hoá khoảng trắng và dòng trống
 function stvCleanChapterText(raw) {
     var html = String(raw || "");
     html = html.replace(/<p\b[^>]*>[\s\S]*?<\/p>/gi, function (block) {
-        if (block.indexOf("@Bạn đang đọc bản lưu trong hệ thống") >= 0) return "";
-        if (block.indexOf("Bạn đang xem văn bản gốc chưa dịch") >= 0) return "";
-        if (block.indexOf("không hỗ trợ xem văn bản gốc") >= 0) return "";
-        return block;
+        return stvIsNoticeText(block) ? "" : block;
     });
-    html = html.replace(/<span\b[^>]*>\s*@Bạn đang đọc bản lưu trong hệ thống\s*<\/span>/gi, "");
+    html = html.replace(/<span\b[^>]*>[\s\S]*?<\/span>/gi, function (block) {
+        return stvIsNoticeText(block) ? "" : block;
+    });
     html = html.replace(/<i\b([^>]*)>([\s\S]*?)<\/i>/gi, function (all, attrs, inner) {
         var re = /([a-zA-Z_][\w-]*)\s*=\s*(['"])([\s\S]*?)\2/g;
         var m;
@@ -263,6 +274,8 @@ function stvCleanChapterText(raw) {
     var out = [];
     for (var i = 0; i < lines.length; i++) {
         var line = lines[i].replace(/[ \t]+/g, " ").replace(/^\s+|\s+$/g, "");
+        // Dự phòng: dòng thông báo nằm thuần (không bọc span/p), vd "Người mua: ..." sau <br>.
+        if (/^Người mua\s*:/i.test(line)) continue;
         if (line) out.push(line);
         else if (out.length && out[out.length - 1] !== "") out.push("");
     }

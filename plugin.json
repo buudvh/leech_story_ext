@@ -290,8 +290,8 @@
     {
       "name": "STV App",
       "author": "HuongMT",
-      "version": 3,
-      "source": "https://sangtacviet.com",
+      "version": 4,
+      "source": "http://14.225.254.182",
       "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/stv.app/stv.app.zip",
       "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/stv.app/icon.png",
       "description": "Đọc truyện trên SangTacViet theo API của app: tải chương trực tiếp, lấy nội dung gốc chưa dịch (bản tiếng Trung)"
