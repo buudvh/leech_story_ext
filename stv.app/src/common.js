@@ -35,15 +35,18 @@ function stvParseBooks(doc) {
         if (!name) name = item.select("b").text().trim();
         if (!name) name = item.text().trim();
 
-        // searchtag thứ nhất là nguồn (qidian, fanqie…) ⇒ nhãn của truyện ở danh sách
+        // searchtag thứ nhất là nguồn (qidian, fanqie…) ⇒ nhãn của truyện; thứ hai là trạng thái (Còn Tiếp / Hoàn Thành)
+        // ⇒ đứng đầu mô tả. searchtag nằm trong .bookextag là thể loại, không tính.
         var tags = item.select("span.searchtag");
         var sourceHost = tags.size() > 0 ? tags.get(0).text().trim() : "";
+        var infoTagCount = tags.size() - item.select("span.bookextag span.searchtag").size();
+        var status = infoTagCount > 1 ? tags.get(1).text().trim() : "";
         var summary = item.select("span[style*=font-size]").text().trim();
 
         results.push({
             name: name,
             author: item.select(".searchbookauthor").text().trim() || "Không rõ",
-            description: summary,
+            description: (status ? "[" + status + "] " : "") + summary,
             tag: sourceHost,
             cover: stvAbsolute(item.select("img").attr("src")),
             link: link,
