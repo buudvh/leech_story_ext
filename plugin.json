@@ -428,6 +428,17 @@
       "description": "chivi.app: truyện Trung dịch máy (chọn được máy dịch) và truyện thành viên dịch sẵn. Cần đăng nhập Chivi để đọc; Chivi mở miễn phí 60 chương đầu, các chương sau và phần vượt hạn mức trừ vcoin của tài khoản",
       "type": "novel",
       "locale": "vi_VN"
+    },
+    {
+      "name": "Tìm web",
+      "author": "HuongMT",
+      "version": 1,
+      "source": "https://www.google.com",
+      "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/tim.web/tim.web.zip",
+      "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/tim.web/icon.png",
+      "description": "Cho Trợ lý AI tìm trên Google, Bing và đọc trang tìm được",
+      "type": "tool",
+      "locale": "vi_VN"
     }
   ]
 }

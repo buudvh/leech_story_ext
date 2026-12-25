@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "name": "Tìm web",
+    "author": "HuongMT",
+    "version": 1,
+    "source": "https://www.google.com",
+    "description": "Cho Trợ lý AI tìm trên Google, Bing và đọc trang tìm được",
+    "locale": "vi_VN",
+    "type": "tool",
+    "language": "javascript"
+  },
+  "needs": ["network"],
+  "tools": [
+    {
+      "name": "web_search",
+      "title": "Tìm trên web",
+      "description": "Tìm trên Google / Bing. Trả tên trang, link và đoạn tóm tắt.",
+      "script": "search.js",
+      "timeout": 60,
+      "input": {
+        "query": { "type": "string", "description": "Câu cần tìm", "required": true }
+      }
+    },
+    {
+      "name": "read_page",
+      "title": "Đọc trang tìm được",
+      "description": "Đọc chữ của một trang đã tìm được, kèm các truyện trang đó dẫn link.",
+      "script": "read.js",
+      "timeout": 60,
+      "input": {
+        "page": { "type": "result", "description": "id của kết quả tìm, hoặc link người đọc dán", "required": true }
+      }
+    }
+  ],
+  "config": {
+    "ENGINE": {
+      "title": "Tìm bằng",
+      "mode": "select",
+      "format": "single",
+      "values": ["Tự động", "Google", "Bing"],
+      "default": "Tự động"
+    }
+  }
+}
