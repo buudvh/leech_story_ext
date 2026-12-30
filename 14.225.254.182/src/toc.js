@@ -57,10 +57,9 @@ function execute(url) {
             // vip = chương trả phí chưa mở; unvip hoặc có trong unlocked = đã mở khoá
             var isPaid = flag === "vip" || flag === "unvip";
             var isLocked = flag === "vip" && !unlocked.hasOwnProperty(chapId);
-            var icon = isLocked ? " 🔒︎" : (isPaid ? " 🔑︎" : "");
 
             chapters.push({
-                name: title + icon,
+                name: title,
                 url: chapUrl,
                 host: baseUrl,
                 lock: isLocked,

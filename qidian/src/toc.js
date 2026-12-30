@@ -29,9 +29,10 @@ function getTocQidian(url) {
     q_list.forEach((q) => {
         q.cs.forEach((e) => {
             data.push({
-                name: formatName(e.cN) + (e.sS == 1 ? "" : " 🔒︎"),
+                name: formatName(e.cN),
                 url: `${BASE_URL}/chapter/${idBook}/${e.id}/`, //
-                pay: e.sS == 1 ? false : true,
+                lock: e.sS != 1,
+                pay: e.sS != 1,
             })
         });
     })
