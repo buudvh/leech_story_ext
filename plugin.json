@@ -134,7 +134,7 @@
       "name": "qidian",
       "author": "HuongMT",
       "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/qidian/qidian.zip",
-      "version": 30,
+      "version": 31,
       "source": "https://sangtacviet.app/search/?find=&host=qidian&minc=0&sort=update&tag=",
       "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/qidian/icon.png",
       "description": "Đọc truyện trên trang https://www.qidian.com (chap miễn phí)"
@@ -282,7 +282,7 @@
       "name": "14.225.254.182",
       "author": "HuongMT",
       "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/14.225.254.182/14.225.254.182.zip",
-      "version": 28,
+      "version": 29,
       "source": "http://14.225.254.182",
       "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/14.225.254.182/icon.png",
       "description": "Đọc truyện trên SangTacViet, hỗ trợ Home, thể loại và chương tải động bằng WebView"
@@ -290,7 +290,7 @@
     {
       "name": "STV App",
       "author": "HuongMT",
-      "version": 6,
+      "version": 7,
       "source": "http://14.225.254.182",
       "path": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/stv.app/stv.app.zip",
       "icon": "https://raw.githubusercontent.com/buudvh/leech_story_ext/main/stv.app/icon.png",
